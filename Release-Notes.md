@@ -18,38 +18,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [2.9.4] - 2026-10-28
-
-### Fixed
-- Proactive release synchronization, static type verification, and documentation maintenance.
-
----
-
-## [2.9.3] - 2026-10-28
-
-### Fixed
-- Proactive release synchronization, static type verification, and documentation maintenance.
-
----
-
-## [2.9.2] - 2026-10-28
-
-### Fixed
-- Proactive release synchronization, static type verification, and documentation maintenance.
-
----
-
-## [2.9.1] - 2026-10-28
-
-### Fixed
-- Proactive release synchronization, static type verification, and documentation maintenance.
-
----
-
 ## [2.9.0] - 2026-10-28
 
-### Added
-- **UX**: Implement P1 roadmap features UX-01 to UX-05 (Zero-Code Studio, Process Discovery, Playbooks, .fleetagent Packs, Unified Omnibar).
+### Fixed
+- Proactive release synchronization, static type verification, and documentation maintenance.
 
 ---
 
