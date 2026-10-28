@@ -1,4 +1,4 @@
-# Release Notes & Version History (Current: `v2.8.9`)
+# Release Notes & Version History (Current: `v2.9.5`)
 
 This page is **automatically synchronized** from [`CHANGELOG.md`](https://github.com/macazaka/personal-agentic-fleet/blob/main/CHANGELOG.md) by `fleet.tools.doc_wiki_enhancer` whenever release versions or release notes are updated.
 
@@ -8,6 +8,48 @@ All notable changes to the **Personal Agentic Fleet** project will be documented
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+---
+
+## [2.9.5] - 2026-10-28
+
+### Fixed
+- Proactive release synchronization, static type verification, and documentation maintenance.
+
+---
+
+## [2.9.4] - 2026-10-28
+
+### Fixed
+- Proactive release synchronization, static type verification, and documentation maintenance.
+
+---
+
+## [2.9.3] - 2026-10-28
+
+### Fixed
+- Proactive release synchronization, static type verification, and documentation maintenance.
+
+---
+
+## [2.9.2] - 2026-10-28
+
+### Fixed
+- Proactive release synchronization, static type verification, and documentation maintenance.
+
+---
+
+## [2.9.1] - 2026-10-28
+
+### Fixed
+- Proactive release synchronization, static type verification, and documentation maintenance.
+
+---
+
+## [2.9.0] - 2026-10-28
+
+### Added
+- **UX**: Implement P1 roadmap features UX-01 to UX-05 (Zero-Code Studio, Process Discovery, Playbooks, .fleetagent Packs, Unified Omnibar).
 
 ---
 
