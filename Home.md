@@ -2,12 +2,16 @@
 
 Welcome to the official **Personal Agentic Fleet Technical Encyclopedia & Operations Wiki**!
 
-[![Release: v2.14.3](https://img.shields.io/badge/Release-v2.14.3-00b4d8.svg)](Release-Notes)
+[![Release: v2.15.0](https://img.shields.io/badge/Release-v2.15.0-00b4d8.svg)](Release-Notes)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-green.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Security: 100/100 PASS](https://img.shields.io/badge/Security%20Audit-100%2F100%20%5B12%20Layers%5D-brightgreen.svg)](Security-Model)
 [![Zero-Token Engine](https://img.shields.io/badge/Architecture-Zero--Token%20Microkernel-orange.svg)](Architecture)
+[![API-First: OpenAPI 3.1.0](https://img.shields.io/badge/API--First-OpenAPI%203.1.0%20%7C%20100%25%20REST-6366f1.svg)](API-Reference)
+[![MCP Ready: 29 Tools](https://img.shields.io/badge/MCP%20Ready-29%20Tools%20%7C%20Stdio%20%2B%20HTTP-059669.svg)](API-Reference)
+[![Voice Copilot: Bi-Directional](https://img.shields.io/badge/Voice%20Copilot-Bi--Directional%20STT%20%2B%20TTS-d97706.svg)](AFCC-and-UI-Features)
 [![Privacy: Local-First](https://img.shields.io/badge/Privacy-100%25%20Local--First%20DPAPI-teal.svg)](Security-Model)
+[![Dev Tools](https://img.shields.io/badge/Dev%20Tools-Copilot%20%7C%20Claude%20Code%20%7C%20Gemini%20%7C%20Amazon%20Q-blueviolet.svg)](Hyperscalers-Token-Optimizer-and-Scheduler)
 [![Hyperscalers](https://img.shields.io/badge/Hyperscalers-Google%20%7C%20Azure%20%7C%20AWS%20%7C%20Claude%20%7C%20Ollama-purple.svg)](Hyperscalers-Token-Optimizer-and-Scheduler)
 [![Windows: 10 / 11](https://img.shields.io/badge/Windows-10%20%7C%2011%20(64--bit)-0078D6.svg?logo=windows)](Installation-and-Quick-Start)
 [![macOS: Universal](https://img.shields.io/badge/macOS-Apple%20Silicon%20%7C%20Intel-black.svg?logo=apple)](Installation-and-Quick-Start)
@@ -52,10 +56,18 @@ Welcome to the official **Personal Agentic Fleet Technical Encyclopedia & Operat
 | **[[Release-Notes]]** | Complete semantic version history and categorized changelog notes (synchronized with `CHANGELOG.md` at `v2.8.6`). |
 
 <!-- AUTO-LATEST-RELEASE:START -->
-## 🆕 Latest Release Highlights (`v2.14.3`)
+## 🆕 Latest Release Highlights (`v2.15.0`)
 
-> **Live Codebase Inventory**: `10` Built-In Agents • `139` REST API Endpoints • `35` Core Microkernel Modules • `21` Automation Tools • `495` Passing Unit Tests (`$0.00` Token Spend) — See **[[Release-Notes]]**
+> **Live Codebase Inventory**: `10` Built-In Agents • `151` REST API Endpoints • `35` Core Microkernel Modules • `21` Automation Tools • `501` Passing Unit Tests (`$0.00` Token Spend) — See **[[Release-Notes]]**
 
 ### Added
-- **Universal "✨ 10 Ways to Improve" & Manual Self-Improvement Engine**: Every built-in core agent (`health`, `overview`, `antigravity`, `backlog`, `optimizer`, `gmail`, `pr_review`, `remote_chat`, `mcp_studio`, `local_llm`) and custom Studio agent now surfaces a **"✨ 10 Ways to Improve"** button across all AFCC views, matrix cards, dense table rows, sidebars, launchpad chips, and Settings cards, auto-generating 10 domain-authentic feature improvements with multi-select checkboxes plus manual user improvement entry and live self-improvement undertaking.
+- **API-First In-Process Router & Auto-Generated OpenAPI 3.1.0 Spec**: Added programmatic `ApiRouter.invoke(method, path, payload)`, `GET /api/openapi.json` (`118+` live endpoints), and `GET /api/architecture/manifest` in [`fleet/api/router.py`](fleet/api/router.py) and [`fleet/api/system_api.py`](fleet/api/system_api.py).
+- **Dual-Transport FastMCP Server (`29 Tools` — Stdio + HTTP Bridge)**: Expanded [`fleet/mcp_server.py`](fleet/mcp_server.py) to `29` MCP tools (`fleet_voice_converse`, `fleet_health_action`, `fleet_email_proposals_and_virus_scan`, `fleet_manage_backlog`, `fleet_evolve_agent`, `fleet_optimize_and_audit`, `fleet_call_api`, etc.) exposed via both Stdio and `GET /api/mcp/tools` + `POST /api/mcp/call`.
+- **Bi-Directional Voice Conversation & Live Activity Copilot**: Added hands-free Speech-to-Text (`SpeechRecognition`) and Text-to-Speech (`speechSynthesis`) voice conversation (`POST /api/voice/converse`, `GET /api/voice/activities`) with live UI activity execution and automatic speech redaction of sensitive IDs.
+- **Email Intelligence 4-Layer Antivirus Scanner & Approval Gate**: Added pre-download attachment malware/heuristic/Defender scanning (`scan_email_attachment_security`) and automatic extraction of `Unapproved` task/agent proposals (`POST /api/gmail/proposals/scan`, `POST /api/gmail/proposals/approve`) requiring explicit user approval before execution.
+- **Multi-Line Prompt Improvisation, Backlog-First Execution & Live LLM Telemetry**: Upgraded manual self-improvement entry across all agents with context-aware LLM prompt improvisation (`POST /api/agents/improve/improvise`), mandatory backlog registration before execution, and a live 4-stage execution & LLM streaming monitor.
+- **Multi-Select Backlog Filtering & Default Startup Agent Setting**: Added multi-choice Status (`Unapproved`, `Idea`, `Planned`, `In Progress`, `Completed`) and Priority (`P0`–`P3`) filtering in the Feature Backlog agent, and configurable `default_agent` startup selection (defaulting to `overview`) in AFCC Settings.
+
+### Security & Privacy
+- **100% Local-Only Personal Data Vault & Default On-Screen ID Masking (`🙈 Mask IDs: On`)**: Scrubbed all personal biomarker and financial/account identifiers from git-tracked source files into local gitignored storage (`fleet/data/fleet_memory.db` & `fleet/data/user/`), added default on-screen account/ID masking with a 1-click reveal toggle, and added 3-layer test isolation guards against unit-test pollution of production databases.
 <!-- AUTO-LATEST-RELEASE:END -->
