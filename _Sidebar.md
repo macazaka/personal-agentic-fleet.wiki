@@ -9,6 +9,7 @@
 ### Desktop & Agents
 - [[AFCC-and-UI-Features|Agentic Fleet Control Center]]
 - [[Built-in-Agents|Built-in Agents Matrix]]
+- [[Tri-Device-Architecture-Project|⌚📱💻 Tri-Device Architecture Project]]
 - [[Customizing-Agents|Customizing Agents]]
 - [[Agent-Development-Guide|Agent Development Guide]]
 - [[UX-Roadmap-and-Feature-Backlog|UX & Agent-Simplicity Backlog]]
